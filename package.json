@@ -1,0 +1,14 @@
+{
+  "name": "casa-diversao-treino",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CASA DIVERSÃO - galeria de treino",
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/filesystem": "^6.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}

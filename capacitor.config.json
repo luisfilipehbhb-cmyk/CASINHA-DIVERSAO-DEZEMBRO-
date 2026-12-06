@@ -1,0 +1,11 @@
+{
+  "appId": "com.casadiversao.treino",
+  "appName": "CASA DIVERSÃO",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
